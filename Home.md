@@ -1,8 +1,12 @@
-A project to create a linux based personal home cum web server. Later adding additional features. 
+A project to create a Linux based personal home cum web server. Later adding additional features
 
 ## Index
 
 ---
+
+## Steps
+
+1. Choosing the operating system
 
 ## Useful links over web
 
