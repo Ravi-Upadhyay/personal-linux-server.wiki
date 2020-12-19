@@ -1,4 +1,4 @@
-1. upower
-```unix
-sudo apt install upower
-```
+List of Additional packages
+
+1. net-tools
+2. apci
